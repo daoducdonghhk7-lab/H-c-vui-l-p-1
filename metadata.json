@@ -1,0 +1,6 @@
+{
+  "name": "Học Vui Lớp 1",
+  "description": "Ứng dụng vừa học vừa chơi dành cho học sinh Lớp 1 ôn luyện Toán, Tiếng Việt và Tiếng Anh theo sách Kết nối tri thức với cuộc sống.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
